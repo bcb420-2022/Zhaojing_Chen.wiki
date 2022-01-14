@@ -1,1 +1,5 @@
-Zhaojing Chen's Jorunal
+Zhaojing Chen's Journal
+## Course materials
+[[Chapter 2 Wiki Editing]]
+
+## Weekly assignment
