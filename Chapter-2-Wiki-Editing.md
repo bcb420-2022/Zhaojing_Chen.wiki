@@ -9,5 +9,5 @@ You can even generate an RSS feed for recent changes or new pages????
 Putting apostrophes ”emphasize text”
 
 An empty line starts a new paragraph
-<br>Link looks like [[Chapter 1 Wiki Editing]]
+<br>Link looks like [[Chapter 2 Wiki Editing]]
 <br> How to add subheader or table of context?
