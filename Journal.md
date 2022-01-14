@@ -2,5 +2,8 @@ Zhaojing Chen's Journal
 ## Course materials
 [[Chapter 2 Wiki Editing]]
 
-## Weekly assignments
- Account set up
+## Week1 
+[[Account set up]]
+
+[[Install Docker]]
+
