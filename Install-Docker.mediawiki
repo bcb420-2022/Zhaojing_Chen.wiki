@@ -1,0 +1,7 @@
+Rstudio does not support  M1 chip, I have to work with the Rstuido desktop using the code 
+
+ docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image:winter2022-arm64 /usr/local/bin/R -e 
+ "rmarkdown::render('/home/rstudio/projects/name_of_rmd.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > 
+ processing_output_filename
+
+Still didn't work
