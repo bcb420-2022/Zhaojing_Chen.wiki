@@ -1,0 +1,1 @@
+I should prepare the course journal, ie listing all the assignments , objective prior to the start of next week
