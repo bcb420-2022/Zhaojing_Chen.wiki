@@ -1,11 +1,11 @@
 [Wiki Editing](https://bcb420-2022.github.io/General_course_prep/wiki.html)
 
-##Concept
+## Concept
 you can comment, edit on Wiki pages freely <br>
 "Watch" tab you to watch your edits <br>
 You can even generate an RSS feed for recent changes or new pages????
 
-##Formatting
+## Formatting
 Putting apostrophes ”emphasize text”
 
 An empty line starts a new paragraph
