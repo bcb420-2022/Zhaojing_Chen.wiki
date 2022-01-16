@@ -13,8 +13,24 @@ username: rstudio
 password: changeit
 *Task 3 : create a file in docker Rstudio and find it in my BCB420 folder
 Reminder to save the file in project o.w it will not show up in the BCB420 folder
-*Task 4 : Navigate Rstudio packages
+*Task 4 : Navigate Rstudio packages 20min 
 
-(Comprehensive R Archive Network)[https://cran.r-project.org/web/packages/]
+Comprehensive R Archive Network: [https://cran.r-project.org/web/packages/]
+<br>Packages viewed by topics[https://cran.r-project.org/web/views/]
+<br>Packages related to the topic Genetic [https://cran.r-project.org/web/views/Genetics.html]
+
+Exercise  : Install and navigate seqinr 40min
+
+ library(seqinr) # not responding
+ seqinr::a # amino acid 3 letter code to amino acid 1 letter code
+
+ seqinr::words(3, c("A", "G", "C", "U")) # gives all possible three letter combination of the four bases AGCU
+
+ install.packages("seqinr") # seqinr package will be downloaded everytime we sun the script which makes our script slow ?? storage
+ if (! requireNamespace("seqinr",quietly= TRUE)) {
+ install.packages("seqinr")
+ } # the package is downloaded everytime when requireNamespace returns FALSE
+
+
 
 == Set up R and Work with it ==
