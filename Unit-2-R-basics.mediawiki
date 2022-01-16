@@ -1,6 +1,6 @@
 == Installing R and R studio ==
 Estimated time: 1h
-<br>Used time : approx 1h (excluding the time that I have tried several workarounds with my M1 and updated my system of my old Mac which took me about 2-3 h and maybe more)
+<br>Used time : approx 2h (excluding the time that I have tried several workarounds with my M1 and updated my system of my old Mac which took me about 2-3 h and maybe more)
 
 *Task 1 : Install R and R studio
 *Task 2 : Install docker (M1 wouldn't work I used my old Mac)
@@ -34,3 +34,22 @@ Exercise  : Install and navigate seqinr 40min
 
 
 == Set up R and Work with it ==
+Estimated time: 2h
+<br>Used time : 
+
+Version control manages changes , track changes,test changes to the source code
+
+* Task 1: Install and Navigate Git 1h
+
+Do not understand the code about Fibonacci numbers and <code>format.(x,"%a)</code>
+ 
+ <cmd><up_arrow> allows you to look up previous commands
+ <cmd><enter> executes the current line your cursor at in the Script Pane and moves to the next line
+ getwd()
+ setwd()
+
+The filename in the script pane turns red means that there are unsaved changes
+ 
+ <alt><up_arrow> shift the current line
+ holding <alt> selects column or types multiple lines at the same time
+ 
