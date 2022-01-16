@@ -1,0 +1,17 @@
+== Installing R and R studio ==
+Estimated time: 1h
+<br>Used time : approx 1h (excluding the time that I have tried several workaround with my M1 and updated my system of my old Mac which took me about 2-3 h and maybe more)
+
+#Task 1 : Install R and R studio
+#Task 2 : Install docker (M1 wouldn't work I used my old Mac)
+ 
+ docker run -e PASSWORD=changeit --rm \
+  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2022 
+localhost:8787
+username: rstudio
+password: changeit
+#3 Task 3 : create a file in docker Rstudio and find it in my BCB420 folder
+Reminder to save the file in project o.w it will not show up in the BCB420 folder
+
+== Set up R and Work with it ==
