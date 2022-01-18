@@ -1,6 +1,8 @@
 Zhaojing Chen's Journal
 ## Course materials
-[[Chapter 2 Wiki Editing]]
+[[Course prep]]
+
+[[R basics ]]
 
 ## Week1 
 [[Account set up]]
