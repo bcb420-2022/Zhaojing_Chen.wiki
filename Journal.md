@@ -1,11 +1,9 @@
 Zhaojing Chen's Journal
 ## Course materials
-[[Course prep]]
-
-[[R basics ]]
+[[Unit 1 Course prep]]
+<br>[[Unit 2 R basics ]]
 
 ## Week1 
 [[Account set up]]
-
-[[Install Docker]]
+<br>[[Install Docker]]
 
