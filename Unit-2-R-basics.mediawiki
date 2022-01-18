@@ -35,7 +35,7 @@ Exercise  : Install and navigate seqinr 40min
 
 == Set up R and Work with it ==
 Estimated time: 2h
-<br>Used time : 
+<br>Used time : 1h but a few materials do not quite understand 
 
 Version control manages changes , track changes,test changes to the source code
 
@@ -52,4 +52,71 @@ The filename in the script pane turns red means that there are unsaved changes
  
  <alt><up_arrow> shift the current line
  holding <alt> selects column or types multiple lines at the same time
+
+<code> R.profile</code> startup command?
+<br> workspace?
+
+== Console, Scripts and Notebooks ==
+Estimated time: 1h
+<br>Used time:10min
+
+Typing into the script is easier for reproducible research 
+<br> RNotebooks are a mixture of markdown and code, usually serve as reports
+<br> Menu is Graphical User Interface as opposed to a command-line interface
+
+== Getting help of R ==
+Estimated time: 15min
+<br>Used time:10min
+* Function help
+ 
+ apropos("med")  # all functions that contain the string "med" and not case sensitive 
+ apropos("^med") # all functions that begin with the string
+ apropos("med$") # end
+
+ ?"~"  # help on operators, place in quotation mark 
+
+* Code help
+*# R-help mailing list
+*# StackOverflow
+*# CrossValidated
+*# Bioconductor[support.bioconductor.org]
+
+== Reproducible example ==40min
+??need an actual scenario example 
+http://adv-r.had.co.nz/Reproducibility.html
+you need the required packages, data, code, and a description of your R environment 
+
+== R syntax ==
+Estimated time:30min
+<br> Used time:30min
+
+ (numbers<-sample(1:20,5)) # parenthesis around an expression performs evaluation and printing the result
+
+== R scalars and vectors ==
+Estimated time:3h
+<br> Used time:
+scalar are vectors of length 1
+<br> mode vs typeof vs class 
+<br> class can be identified by users 
+<br> typing a function without paraentheses returns the source code 
+ 
+ objectInfo(3) # integers are double precision float by default
+ objectInfo(3L) # R special integer notation
+ ?? objectInfo("pi") # why the warning ? it is a string the funct
+ ?? identical (a, b) # evaluate whether a, b have the same mode,type, class and object/structure contents?
+
+<code> c()</code> concatenates elements into a vector
+<br> all the elements of vectors must be of same type if we have <code> (mixed_type<-c(1,2,"")</code>, then <code> class(mixed_type)</code> is characterified 
+<br>1 is the first element not 0
+<br> <code> head(myVec, n)</code> gives the first n elements and <code> tail(mVec,n)</code> gives the last n elements
+
+ seq(from=2,to=6,by=2) 
+ myVec[seq(2,6,2)]
+ a<-c(1,3,4,1)
+ myVec[a] # retrieve four elements
+
+
+
+
+
  
