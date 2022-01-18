@@ -94,7 +94,7 @@ Estimated time:30min
 
 == R scalars and vectors ==
 Estimated time:3h
-<br> Used time:
+<br> Used time:1h+
 scalar are vectors of length 1
 <br> mode vs typeof vs class 
 <br> class can be identified by users 
