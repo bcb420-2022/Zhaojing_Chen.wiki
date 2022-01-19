@@ -140,6 +140,31 @@ we use a matrix which is a vector with the number of rows and columns defined fo
  dim(a) <- c(2,2,3) # example of higher dimensional data ?
 
 == Data frames ==
+Estimated time:30min
+<br> Used time:
+
+Data frame us a type of data project, usually the result from external data from an input file is data frame
+
+== Subsetting and filtering ==
+Estimated time: 30min
+<br> Used time: 30min
+
+I learned subsetting by rows, columns, names, and by conditions 
+<br> I learned how to order data frames using <code> order()</code> and to subset by matched value using <code> grep()</code>
+<br> I learned how to replace and order elements 
+
+==Control structure of R ==
+Estimated time: 30min
+<br> Used time: 2h
+
+I learned how to use <code> if(), elseif(),else(),ifelse(),for(),while(),seq(),seq_along(),runif(),||,&&</code>
+<br>I learned that vectorilzed function as much faster because it treated all elements in the vector at once
+<br> I am a bit confused about <code> round((36*table(outcomes))/N)</code>
+<br> the version 2 in the execution time topic, I don't see any difference between version 1 and 2
+<br>I don't quite understand the meaning of <code>integer(0)</code> and why <code> seq_along(v0)[i]</code> prints an empty vector but <code>for ( i in 1:length(v0)){
+    print(v0[i])
+}</code> prints <integer(0)
+
 
 
 
