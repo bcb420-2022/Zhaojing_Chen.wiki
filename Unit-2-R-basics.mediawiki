@@ -31,6 +31,9 @@ Exercise  : Install and navigate seqinr 40min
  install.packages("seqinr")
  } # the package is downloaded everytime when requireNamespace returns FALSE
 
+?? what is the command there is a command to extract R sample code from a vignette, to experiment with it.
+?? library() download packages everytime, so this will takes up storage spaces? we already install the packages, why using library() will download it again?
+browseVignettes("seqinr")    # available vignettes???
 
 
 == Set up R and Work with it ==
@@ -164,6 +167,14 @@ I learned how to use <code> if(), elseif(),else(),ifelse(),for(),while(),seq(),s
 <br>I don't quite understand the meaning of <code>integer(0)</code> and why <code> seq_along(v0)[i]</code> prints an empty vector but <code>for ( i in 1:length(v0)){
     print(v0[i])
 }</code> prints <integer(0)
+
+== Function == 
+Estimated time: 30 min
+Used time : 30min
+
+Function is identified as <code> < function name>()</code> 
+We can read function code without typing ()
+Method is a more generic code
 
 
 
