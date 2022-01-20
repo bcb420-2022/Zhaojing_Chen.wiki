@@ -56,8 +56,13 @@ The filename in the script pane turns red means that there are unsaved changes
  <alt><up_arrow> shift the current line
  holding <alt> selects column or types multiple lines at the same time
 
-<code> R.profile</code> startup command?
-<br> workspace?
+<code> R.profile</code> startup command? Does this means that if I have a file ends in R.profile, when I start R studio, I will see this file , what if I have multiple R.profile files
+<br> workspace? why would the data be overwrite?
+<br> I changed the working directory fo the files from the R basic exercise folder but the file still there.
+
+
+
+
 
 == Console, Scripts and Notebooks ==
 Estimated time: 1h
