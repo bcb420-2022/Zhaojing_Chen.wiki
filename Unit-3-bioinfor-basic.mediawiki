@@ -1,0 +1,45 @@
+https://bcb420-2022.github.io/Bioinfo_Basics/bioinfo-databases.html
+
+== Abstraction ==
+Estimated time: 30 min
+<br>Used time: 15 min
+
+Abstraction_pdf (https://bcb420-2022.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf)
+<br>I learned the concept of abstraction that makes biological events computable
+
+== Storing Data == 
+Estimated time: 30 min
+<br>Used time: 30 min
+
+Cannot open the document 
+<br> <code>rm()</code> delete from memory??
+I learned different ways to store data including Text files, Spreadsheets,R and connected R to extra database application like SQL
+
+== Bioinformatics Databases ==
+Estimated time: 30 min
+<br>Used time: 20 min
+DATABSES_pdf ( https://bcb420-2022.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf)
+
+*Databases are much more than storing data, it is a layering system of components to store, update, retrieve and evaluate information. 
+*For users, it mainly consists of GUI, high-through output application, IS for cross referencing and command line for Database Administrator
+* Query system evaluates all interaction requests and translate them into the correct context 
+* Storage management affects actual transactions of the data. we use databases that are ACID compliant
+* Primiary and Secondary Databases
+*Data Objects store the actual data
+
+== NCBI databases and services ==
+Estimated time: 30 min
+<br>Used time: 40 min
+*performed basic search(Entrez) of mbp1(non-specific) on NCBI
+*understand how to search (Boolean, wildcards,limits,filters,keywords,name, organism)
+https://www.ncbi.nlm.nih.gov/books/NBK3837/
+*restrict search of Mbp1 by Mbp1[protein name] AND "Saccharomyces cerevisiae"[organism]
+*identical entry 
+*Task 9 
+** RefSeq ID of Mbp1 : NP_010227.1
+** Uniport : P39678.1
+*PubMed Weighted 
+*PubMed search by author lastname[au],searchfield,journal[ta],Publication data[dp],title[ti], AND, OR, NOT, ()
+https://pubmed.ncbi.nlm.nih.gov/help/#combining-with-boolean-operators
+*access literature code 
+
