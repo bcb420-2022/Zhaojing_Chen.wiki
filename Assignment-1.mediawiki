@@ -1,0 +1,5 @@
+==Step 1 : select dataset ==
+Estimated time : 3h
+<br>Used time:
+I have spent 1h on the lecture video for how to filter dataset.
+<br> I have an idea in my mind that I want to search for datasets about variants vs wildtype
