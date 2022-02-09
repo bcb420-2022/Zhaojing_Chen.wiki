@@ -1,5 +1,8 @@
 ==Step 1 : select dataset ==
 Estimated time : 3h
-<br>Used time:
-I have spent 1h on the lecture video for how to filter dataset.
+<br>Used time: 3h
+I have spent 1h on the lecture video on how to filter datasets.
 <br> I have an idea in my mind that I want to search for datasets about variants vs wildtype
+<br> I spent 1h performed data filtering using the package <code> GEOmetadb </code> 
+<br> I found one particularly interesting study but the data consisted of multiple data types (Crispr-guide RNAseq , RNA-seq, etc), and so it would be difficult to find the particular subset of RNA-seq if I don't fully understand the paper. (GSE136693)
+<br> I found another dataset but it is in mice, HAD TO CONFIRMED WITH THE PROF.
