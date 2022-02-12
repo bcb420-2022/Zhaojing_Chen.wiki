@@ -8,7 +8,7 @@ I have spent 1h on the lecture video on how to filter datasets.
 <br> I found another dataset but it is in mouse, the prof say it would be difficult working with mourse
 <br> I spend another 1 h looking for papers I am interested in.
 
-==Step 2 : Normalization
+==Step 2 : Normalization==
 Estimated time : 5h
 <br>Used time: 
 <br>I have spent 1.2 h on the lecture video on how to filter datasets
