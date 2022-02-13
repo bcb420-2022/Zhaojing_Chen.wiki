@@ -11,5 +11,9 @@ I have spent 1h on the lecture video on how to filter datasets.
 ==Step 2 : Normalization==
 Estimated time : 5h
 <br>Used time: 
+<br> I spent 3h reading selected paper on RNA-seq and the publication related to my dataset.
 <br>I have spent 1.2 h on the lecture video on how to filter datasets
 <br>I spend 2 h exploring the dataset and create a density plot and exploring the R plot function
+<br>I spend 2 h normalizing the data, I found my data has multiple groups
+
+
