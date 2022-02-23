@@ -1,19 +1,54 @@
-==Step 1 : select dataset ==
+==Step 1 : Select dataset ==
 Estimated time : 3h
 <br>Used time: 3h
 I have spent 1h on the lecture video on how to filter datasets.
 <br> I have an idea in my mind that I want to search for datasets about variants vs wildtype
 <br> I spent 1h performed data filtering using the package <code> GEOmetadb </code> 
 <br> I found one particularly interesting study but the data consisted of multiple data types (Crispr-guide RNAseq , RNA-seq, etc), and so it would be difficult to find the particular subset of RNA-seq if I don't fully understand the paper. (GSE136693)
-<br> I found another dataset but it is in mouse, the prof say it would be difficult working with mourse
+<br> I found another dataset but it is in mouse, the prof say it would be difficult working with mouse
 <br> I spend another 1 h looking for papers I am interested in.
+<br> The final selected data is GSE152201
 
 ==Step 2 : Normalization==
 Estimated time : 5h
-<br>Used time: 
-<br> I spent 3h reading selected paper on RNA-seq and the publication related to my dataset.
+<br>Used time:  10h
+<br> I spent 3h reading the selected paper on RNA-seq and the publication related to my dataset.
 <br>I have spent 1.2 h on the lecture video on how to filter datasets
-<br>I spend 2 h exploring the dataset and create a density plot and exploring the R plot function
-<br>I spend 2 h normalizing the data, I found my data has multiple groups
+<br>I spend 2 h exploring the dataset and creating a density plot and exploring the R plot function
+<br>I spend 3 h normalizing the data
+=== Procedure === 
+* filter out genes with count per million that is smaller than 3 (replicate number) 
+* creat density plot for each condition using <code>apply()</code>
+* normalize the data using <code>EdgeR</code> package 
+* plot the normalized density graph 
+* project the data in 2D using <code>plotMDS()</code>
+* creat a design matrix and estimate the deviation using <code>estimateDisp</code>, visualizing by <code>lotBCV()</code> 
+# 0 in the design matrix is corrspounding to intercept 
+
+==Step 3 : Identifier mapping ==
+Estimated time : 5h
+<br>Used time:  10h
+<br> In this step, to avoid mistakes, and because different sequencing techniques have different reference genomes, we want to map ensembl_id to HUGO id for downstream analysis. ?? 
+=== Procedure ===
+* using BioMart, we know that we can map ensembl_if to HUGO_symbol because both are present 
+* We have included both to merge using <code> merge()</code>
+* some cannot be mapped, some do not have HGNC symbol
+* include missing HGNC symbol with the original dataset if by change something significant happened at that gene
+
+I think the hard part of this assignment for me is I can never find a dataset/ paper that I am satisfied with. I spend a lot of time finding datasets and all of them have different problems. Some do not have count, some have normalized count, some do not have ensembl_id. It is really frustrating with the freedom geo gives to the provider to provide whatever data they want.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
