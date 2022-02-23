@@ -35,6 +35,9 @@ Estimated time : 5h
 * some cannot be mapped, some do not have HGNC symbol
 * include missing HGNC symbol with the original dataset if by change something significant happened at that gene
 
+
+== Reflect ==
+
 I think the hard part of this assignment for me is I can never find a dataset/ paper that I am satisfied with. I spend a lot of time finding datasets and all of them have different problems. Some do not have count, some have normalized count, some do not have ensembl_id. It is really frustrating with the freedom geo gives to the provider to provide whatever data they want.
 
 
