@@ -26,11 +26,18 @@ Need consistent updating genomic annotation for accurate interpretation
 *This annotation set is updated regularly 
 
 # Where can I find this data? (link to the download web address or ftp site or publication where it can be found) how is the data formatted and released? Does it exist in some sort of standard file format? What identifiers are associated with these annotations?
-* you can find the data on the website (http://www.hgmd.org) 
+
+* HGMD data are not available for download from the HGMD Public website. The full dataset is available without restriction under license from Qiagen/Biobase. (http://www.hgmd.org/)
 
 * This database is formatted in Variant Call Format (VCF)(Danecek et al. 2011). VCF is a standardized format for computational analysis. It  mimics the formate of data normally produced by NGS
+
 * identifier associated with these annotation includes dbSNP identifer, hg19/hg38 coordinate, hg19/hg38 VCF,
 HGMD accession number, PubMed ID, HUGO gene symbol, HUGO gene ID
 ,Entrez gene ID or OMIM ID
 [439_2020_Article_2199.pdf](https://github.com/bcb420-2022/Zhaojing_Chen/files/8151471/439_2020_Article_2199.pdf)
+
+=== Citation ===
+Stenson, Peter D et al. “The Human Gene Mutation Database (HGMD®): optimizing its use in a clinical diagnostic or research setting.” Human genetics vol. 139,10 (2020): 1197-1207. doi:10.1007/s00439-020-02199-3
+
+Cooper DN, Krawczak M. (1993) Human Gene Mutation. BIOS Scientific Publishers, Oxford [Reprinted with revisions 1994, reprinted in paperback 1995]
 
