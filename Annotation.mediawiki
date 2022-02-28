@@ -12,8 +12,24 @@ Need consistent updating genomic annotation for accurate interpretation
 == Find out the following information ==
 
  What sort of data is it? What sort of information does it offer us?
+
+HGMD is a database consisting of curated data from peer-review publications about germline mutation in genes that are believed to underlies inheritable diseases. The information offered by this database includes different types of mutation, variant class(disease-causing etc), genotype-phenotype relationship, dbSNP ID, chromosomal coordinates, HGVS nomenclature, population frequency
+data, relevant literature, evolutionary conservation data and functional predictions. There is an public version and an professional version. some of those information might not be accessible in the public version 
+
  When and where was it published? Was it published?
+This database was originally established for the study of the mutation mechanism  (Cooper and Krawczak 1993). It was originally published in 1993 
+
  Is this annotation set updated regularly or is it a static source?
+This annotation set is updated regularly 
+
+
  Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
  How is the data formatted and released? Does it exist in some sort of standard file format?
   What identifiers are associated with these annotations?
+Variant Call Format (VCF)
+identifier including 
+dbSNP identifer, hg19/hg38 coordinate, hg19/hg38 VCF,
+HGMD accession number, PubMed ID, HUGO gene symbol, HUGO gene ID
+, Entrez gene ID or OMIM ID
+[439_2020_Article_2199.pdf](https://github.com/bcb420-2022/Zhaojing_Chen/files/8151471/439_2020_Article_2199.pdf)
+
