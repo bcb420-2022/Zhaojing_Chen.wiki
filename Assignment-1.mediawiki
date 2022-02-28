@@ -40,6 +40,10 @@ Estimated time : 5h
 
 I think the hard part of this assignment for me is I can never find a dataset/ paper that I am satisfied with. I spend a lot of time finding datasets and all of them have different problems. Some do not have count, some have normalized count, some do not have ensembl_id. It is really frustrating with the freedom geo gives to the provider to provide whatever data they want.
 
+I just figured out that maybe I should have run two normalizations for each of the cell lines and then bind it back? 
+
+Many of the specific code is in the BCB420 lecture, you can always reference back. 
+
 
 
 
