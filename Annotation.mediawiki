@@ -1,0 +1,19 @@
+== What is genome annotation? ==
+
+Genome annotation is the identification of the location and function of genes while annotating other genetic feature such as non-coding regions from a raw genome sequence
+<img width="863" alt="Screen Shot 2022-02-27 at 5 44 23 PM" src="https://user-images.githubusercontent.com/81431133/155911066-ed98ab34-6f86-4a82-a48d-a74dfc0b80c3.png">
+
+Genome annotation can be  carried out by computers using " Marker pipeline " or by scientists using genomic programs such as Appollo
+
+Need consistent updating genomic annotation for accurate interpretation 
+
+
+
+== Find out the following information ==
+
+ What sort of data is it? What sort of information does it offer us?
+ When and where was it published? Was it published?
+ Is this annotation set updated regularly or is it a static source?
+ Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+ How is the data formatted and released? Does it exist in some sort of standard file format?
+  What identifiers are associated with these annotations?
