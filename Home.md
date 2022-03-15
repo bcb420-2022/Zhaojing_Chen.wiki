@@ -8,3 +8,15 @@ Welcome to the Zhaojing_Chen wiki!
 [[Insights]]
 
 [[Assignment 1 ]]
+
+## Week 5- Week 7
+
+[[markdown tips ]]
+
+[[Annotation]]
+
+## Assignment 2 
+
+[[Differential gene expression]]
+
+[[Enrichment analysis]]
