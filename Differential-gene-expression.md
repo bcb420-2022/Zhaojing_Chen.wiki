@@ -1,3 +1,4 @@
+
 # Differential Expression
 
 ###### Summary of previous work 
@@ -224,12 +225,7 @@ adds an annotation a row on top make all positive cell green all the negative ye
 
 EdgeR have more models 
 
-Analysis package designed for the processing of RNASeq data. Interestingly, the Limma guide direct users to use edgeR up to the point of calculating differential expression. And limma and edgeR are all written by the same people though... There are many different models available in edgeR that can be used for differential expression.
-exactTest - used for models that only have one factor
-Quasi liklihood - used for more complicated models and is highly recommended -> fitting a generalized linear model 
-for bulk RNASeq experiments. (glmQLFTest)
-liklihood ratio test - can be useful for some experiments with limit number of
-samples or single sample RNA Seq.. (glmLRTest)
+
 
 
 
