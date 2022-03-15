@@ -15,7 +15,7 @@ Welcome to the Zhaojing_Chen wiki!
 
 [[Annotation]]
 
-## Assignment 2 
+### Assignment 2 
 
 [[Differential gene expression]]
 
