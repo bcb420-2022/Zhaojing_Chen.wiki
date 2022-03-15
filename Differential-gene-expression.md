@@ -1,5 +1,10 @@
 # Differential Expression
 
+* Estimated time taken : I actually do not know how long it will takes me to finish
+* Time taken ~ 40h 
+
+Notes : pay attention to details 
+
 ###### Summary of previous work 
 
 * In the last assignment, I was working with gene expression data  pulling from Geo with id GSE152201. This dataset describes the experiment done for two breast cancer cell lines; HCC70 and MDA. HCC70 is a basal cell line while MDA is a meschemyal cell line. Each cell line was treated with a control(ETOH), and a treatment(DEX) with three replicates each. DEX is a inducer of GR, the experiment is trying to find out what genes are upreguated by this inducer. Complemented by other experiments, they ulitmately wanted to show that GR coordinates with STAT3 to active gene expression signature for basal-like triple-negative breast cancer. For this dataset, I filtered the gene that has count per million less than 3 for each cell line, normalizing by treatment using EdgeR. I also mapped the ensembl gene id to HGNC symbol using Biomart and merged the  HGNC symbol that was originally existed in my dataset to the unmapped HGNC symbol. I filtered the genes with duplicated ensembl id and the final coverage was 
