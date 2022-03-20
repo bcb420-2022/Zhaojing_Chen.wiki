@@ -12,7 +12,8 @@ Use this list of genes:[genelist.txt](https://github.com/bcb420-2020/Student_Wik
 My Steps
 
 * copy and paste the gene in the genelist in the search box, adjust the options as above and I also selected No elelctronic GO, and then  run query
-* Select Ensembl id aithe the most Go annotaion 
+* Select Ensembl id aithe the most Go annotation 
+* link to the result page https://biit.cs.ut.ee/gplink/l/OyZ0eGVJRQ
 
 
 
