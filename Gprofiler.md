@@ -1,3 +1,5 @@
+
+
 # G:Profiler
 
 Use this list of genes:[genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) as your query set and run a [g:profiler](https://biit.cs.ut.ee/gprofiler/gost) enrichment analysis with the following parameters:
@@ -24,7 +26,7 @@ For a term size between 1 to 10000
 * REAC returns Immune System
 * WP returns Allograft Rejection 
 
-![Enrichment result for terms between 2 and 10000](https://github.com/bcb420-2022/Zhaojing_Chen/blob/main/top3_2_10000.png){width=20%}
+![Enrichment result for terms between 2 and 10000.](https://github.com/bcb420-2022/Zhaojing_Chen/blob/main/top3_2_10000.png){width=20%}
 
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
 
@@ -46,6 +48,8 @@ For a term size between 1 to 10000
 * GO:BP  returns positive regulation of leukocyte cell-cell adhesion
 * REAC returns Immunoregulatory interactions between a Lymphoid 
 * WP did not change, it returns Allograft Rejection 
+
+![{width=50%}](https://github.com/bcb420-2022/Zhaojing_Chen/blob/main/top3_5_200.png)
 
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
