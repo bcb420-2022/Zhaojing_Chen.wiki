@@ -50,3 +50,24 @@ For a term size between 1 to 10000
 * There are  four subtypes of Ovarian center introduced in Lec 6. They are  Immuno, Mesenchymal, Proliferative and differential. Judging by the top terms, it is immuno
 
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+
+6. 
+
+```R
+file <-read.delim("all2_10000.txt", header = TRUE, sep = "\t")
+class(file$Genes)
+file_top3<-file[which(file$Description %in% c("immune system process", "Immune System","Allograft Rejection")),]
+top_compar <-file[grep("TFEC",file$Genes),]
+```
+
+* Since I used the file containing term between 2-10000, there are a total of 23 terms returned. Ranking by p_value, the top three terms are response to stimulus, response to stress, and cellular response to stimulus
+
+###### Practice adding photos in rmarkdown
+
+```R
+![caption.](file path)
+# set working direction to folder that has the file
+![Enrichment analysis result for term size between 2-10000.](top3_2_10000.png)
+
+```
+
