@@ -24,6 +24,8 @@ For a term size between 1 to 10000
 * REAC returns Immune System
 * WP returns Allograft Rejection 
 
+![Enrichment result for terms between 2 and 10000](https://github.com/bcb420-2022/Zhaojing_Chen/blob/main/top3_2_10000.png){width=20%}
+
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
 
 For a term size between 1 to 10000
