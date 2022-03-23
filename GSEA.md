@@ -4,6 +4,7 @@
 # Journal entry 
 
 Estimated Time : 2h
+
 Actual Time : 3h
 
 Obstacles : couldn't find database file initially
