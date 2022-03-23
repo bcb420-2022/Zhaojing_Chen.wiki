@@ -6,14 +6,14 @@
 * we have the gene list and the background which contains all the genes we discovered in our experiments, then we add annotaion databse the defines pathways and we want to know how many of the genes in my gene list fall into a particular pathway ? Is it significantly more than we would have expected ?
 * e.g. If this pathway has 10 genes, 8 of which are in my gene list, what are the chances of finding those 8 genes given all this expression data  --- Fisher exact
 
-###### Fisher's  exact Test
+### Fisher's  exact Test
 
 * Null hypothesis : my gene list is a random sample from the background
 * Alternative hypothesis : more genes related to this pathway than expected in my list\
 * What are the chances of seeing this gene set in your up reguated list ? If the chance of seeing this gene set is really low base on your background and you gene list contains them all, this gene set must be upreguated 
 * If the background contains all red genes, and the pathway contains all black genes, the chance containing all balck gene from a random gene list is very low. If out gene list has all the  balck genes, then it associated with a very strong p- value 
 
-#### gprofiler2 
+## gprofiler2 
 
 * [**gprofiler2** ](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7859841/#ref-8) is a collection of wrapper functions in R that simplify sending POST requests to the g:Profiler REST API using the RCurl package
 * <code>gost </code>  is one of the four main API wrapper and is used for functional enrichment analysis
@@ -29,7 +29,7 @@ down = subset(results_sig, log2FoldChange < 0)
 
 ```
 
-###### Annotation database
+### Annotation database
 
 *  Have database includes GO, KEGG etc. and you can upload your own un a Gene Matrix Transposed file format, defualt is use all annotation database for enrichment analysis 
 *  For cases where the list of interesting genes can be ranked by some biologically meaningful measure, such as P-value or fold change in differential analysis, g:Profiler provides an ordered query option that takes the ranking into account when performing enrichment tests. The testing is then performed iteratively, starting from the first gene and sequentially adding genes one by one. For every term, the smallest enrichment P-value is reported along with the corresponding gene list size
@@ -43,7 +43,7 @@ head(gp_up_ordered$result, 8)
 
 ```
 
-###### Visulization
+### Visulization
 
 * Manhattan plot, x axis shows the annotation database used, y axis shows the entichment p-vlaues on -log10 scale
 * Each circle on this plot corresponds to a single term. The circles are colored according to the annotation source and size-scaled according to the total number of genes annotated to the corresponding term
@@ -51,7 +51,7 @@ head(gp_up_ordered$result, 8)
 * For the same reason, by default the values on the y-axis are capped to a maximum value of 16 that corresponds to P-value less than 10 −16 . The same default threshold is also used in the statistical tests in R. This selection can be switched off to show the P-values in a wider scale range.
 * As a unique feature, compared to other similar packages, the parameter interactive enables to switch between interactive plotly graph for browsing or static ggplot graph for saving as an image file. The parameter capped enables to turn off the upper limit of y-axis.
 
-###### Grpofiler web server 
+### Grpofiler web server 
 
 * Any organism in ensembl you can find in gprofiler
 * paste the up or down regulated gene list in the query box
