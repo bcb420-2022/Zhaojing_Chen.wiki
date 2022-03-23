@@ -1,5 +1,5 @@
 
-[[GESA notes]]
+[[GSEA notes]]
 
 # Journal entry 
 
