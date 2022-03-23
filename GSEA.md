@@ -3,6 +3,11 @@
 
 # Journal entry 
 
+Estimated Time : 2h
+Actual Time : 3h
+
+Obstacles : couldn't find database file initially
+
 Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes(mesenchymal genes have positive scores, immunoreactive have negative scores). perform a GSEA preranked analysis using the following parameters:
 
 - [mesenchymal vs immuno rank file (Links to an external site.)](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
