@@ -11,6 +11,13 @@ Welcome to the Zhaojing_Chen wiki!
 [[Assignment 2 ]]
 
 
+# Journal entry
+
+[[Annotation]]
+
+[[Gprofiler]]
+
+
 # Journal 
 
 ## Week 1 - Week 2
@@ -24,17 +31,9 @@ Welcome to the Zhaojing_Chen wiki!
 ## Week 3 - Week 5
 
 
-
-
 ## Week 6- Week 8
 
 [[markdown tips ]]
-
-[[Annotation]]
-
-[[Gprofiler]]
-
-
 
 [[Differential gene expression]]
 
