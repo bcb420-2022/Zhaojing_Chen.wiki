@@ -2,18 +2,31 @@ Welcome to the Zhaojing_Chen wiki!
 <br> I am a fourth-year student double majoring in Genome Biology and Statistics 
 <br> my contact information is zhaojing.chen@mail.utoronto.ca
 
-## Week 1 - Week 2
-
-
-
-[[Journal]]
-
-
 [[Insights]]
+
+# Assignment 
 
 [[Assignment 1 ]]
 
-## Week 5- Week 7
+[[Assignment 2 ]]
+
+
+# Journal 
+
+## Week 1 - Week 2
+
+[[R basics]]
+
+[[Account set up]]
+
+[[ Install Docker]]
+
+## Week 3 - Week 5
+
+
+
+
+## Week 6- Week 8
 
 [[markdown tips ]]
 
@@ -21,12 +34,6 @@ Welcome to the Zhaojing_Chen wiki!
 
 [[Gprofiler]]
 
-### Assignment 2 
-
-* Estimated time: I actually do not know how long it will take me to finish
-* Actual time~ 50h 
-
-Notes: pay attention to details 
 
 
 [[Differential gene expression]]
