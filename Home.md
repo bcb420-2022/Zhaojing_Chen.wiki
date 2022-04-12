@@ -10,6 +10,8 @@ Welcome to the Zhaojing_Chen wiki!
 
 [[Assignment 2 ]]
 
+[[Assignment 3 ]]
+
 
 # Journal entry
 
