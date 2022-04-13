@@ -45,4 +45,10 @@ Welcome to the Zhaojing_Chen wiki!
 
 ## Week 9 - Week 12
 
-[[GESA notes]]
+[[GESA note]]
+
+[[Cytoscape manual]]
+
+[[Post Analysis and Dark Matter]]
+
+[[GSEA and Enrichment pipline]]
