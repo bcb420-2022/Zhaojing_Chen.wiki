@@ -49,6 +49,6 @@ Welcome to the Zhaojing_Chen wiki!
 
 [[Cytoscape short manual]]
 
-[[Post analysis and Dark matter]]
+[[Post analysis and Dark matters]]
 
 [[GSEA and Enrichment analysis pipline]]
