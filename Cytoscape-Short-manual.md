@@ -71,3 +71,5 @@ There is the Reactome app in Cytoscape, but it does not offer a way to search us
 * you can put in expression value, log fold change rank file, shows both the direction and strength up or down regulated genes by loading table 
 
 * load pathway, and put rnak file to see where in the pathways genes are up or down regualted of which gene, and how that affect the signal using the style panel -> fill -> select your rank columns
+
+* In A3, problems, I initially select the ROBO signaling, it is the geneset that connects to a lots of different geneset but when I load my rank file, few genes show expression. I noticed this pathway is a nested pathway, there are many more genes listed below not in the pathway and I export the pathway node table and compare to my gene symbol in my rank file. I had to remove the trailing space to have more matches. Nevertheless, I switch to another genesets for post analysis.
