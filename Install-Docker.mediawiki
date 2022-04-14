@@ -4,4 +4,4 @@ Rstudio does not support  M1 chip, I have to work with the Rstuido desktop using
  "rmarkdown::render('/home/rstudio/projects/name_of_rmd.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > 
  processing_output_filename
 
-Still didn't work
+Still didn't work, change to using desktop r 
