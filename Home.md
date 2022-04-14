@@ -49,6 +49,8 @@ Welcome to the Zhaojing_Chen wiki!
 
 [[GSEA notes]]
 
+[[Network Visualization and Analysis]]
+
 [[Cytoscape short manual]]
 
 [[Post analysis and Dark matters]]
